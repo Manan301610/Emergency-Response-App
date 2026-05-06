@@ -1,0 +1,37 @@
+name: smart_emergency
+description: Smart Emergency Response & Incident Reporting App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # Hive - works on Chrome Web + Windows + Android + iOS
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0   # Handles Flutter/Web init automatically
+
+  # Unique ID generation
+  uuid: ^4.3.3
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+  # Date formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
